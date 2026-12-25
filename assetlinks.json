@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.evilickyt_bit.twa",
+      "sha256_cert_fingerprints": [
+        "B5:C5:13:53:ED:4F:DA:6B:91:CF:F4:F9:33:15:8F:D2:6F:90:F4:F4:C5:0F:5A:FD:A6:23:5E:47:11:A1:9A:50",
+        "56:EE:5D:A4:E6:3F:5A:35:F7:DE:8B:B8:D1:43:71:40:28:B1:6B:D6:C1:B0:88:6F:57:B3:C5:59:C8:E3:E9:93"
+      ]
+    }
+  }
+]
